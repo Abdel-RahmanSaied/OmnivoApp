@@ -108,6 +108,33 @@ An opt-in suite controls a real LG TV. It is skipped unless you configure it; th
 
 One limit to know about: the first pairing trusts whichever device answers at the address you chose, so pair on a network you trust.
 
+## Contributing
+
+Bug reports, TV test results and pull requests are welcome.
+
+**Test on your TV.** This is the most useful help right now, because only one LG model has been tested. [Open an issue](https://github.com/Abdel-RahmanSaied/OmnivoApp/issues) with the TV's model and software version, your phone's OS, and what worked or failed. You can copy logs from the app's Diagnostics screen. Pairing keys are redacted, but remove your TV's IP address and device ID before posting.
+
+**Send a change**
+
+1. For anything larger than a small fix, open an issue first so we can agree on the approach. The project has no license yet, so ask there if you're unsure how your contribution could be used.
+2. Fork the repository and create a branch.
+3. Add or update tests for any behavior you change.
+4. Run the checks below, plus `dart test` in each package you changed.
+5. Open a pull request that explains what changed and which TV you tested on, if any.
+
+```sh
+dart format lib test packages
+flutter analyze
+flutter test
+```
+
+**Project rules**
+
+- Add new interface text in both English and Arabic, in `lib/l10n/app_en.arb` and `lib/l10n/app_ar.arb`.
+- Never log pairing keys, PINs or text the user types.
+- Use made-up IP addresses and device IDs in tests, never those of your own devices.
+- Don't copy code from other projects. If you learned a protocol detail from one, credit it in the package's `NOTICE` file.
+
 ## License
 
 No license has been chosen yet, so all rights are reserved. Third-party attributions are in the `NOTICE` files of the [LG](packages/omnivo_lg_webos/NOTICE), [Samsung](packages/omnivo_samsung_tizen/NOTICE) and [Android TV](packages/omnivo_android_tv/NOTICE) packages.
