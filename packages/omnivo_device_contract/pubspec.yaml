@@ -1,0 +1,13 @@
+name: omnivo_device_contract
+description: Shared DeviceConnection contract suite run by every Omnivo adapter (test-only).
+version: 0.1.0
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.14.0
+dependencies:
+  omnivo_core:
+    path: ../omnivo_core
+  test: ^1.26.0
+dev_dependencies:
+  lints: ^6.1.0

@@ -1,0 +1,20 @@
+name: omnivo_android_tv
+description: Omnivo Android TV / Google TV Remote Protocol v2 adapter — pure Dart.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.14.0
+dependencies:
+  # MIT. RSA-2048 key generation, SHA-256 and PKCS#1 v1.5 signing for the
+  # per-install client certificate. See PROTOCOL-NOTES.md "Dependencies".
+  pointycastle: ^4.0.0
+  omnivo_core:
+    path: ../omnivo_core
+  omnivo_discovery:
+    path: ../omnivo_discovery
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.26.0
+  omnivo_device_contract:
+    path: ../omnivo_device_contract

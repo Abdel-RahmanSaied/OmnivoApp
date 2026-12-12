@@ -1,0 +1,13 @@
+include: package:lints/recommended.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-raw-types: true
+
+linter:
+  rules:
+    prefer_initializing_formals: false # named public param `log` mapped to private field
+
+formatter:
+  page_width: 120

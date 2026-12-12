@@ -1,0 +1,10 @@
+name: omnivo_core
+description: Omnivo universal device core — pure Dart domain model, interfaces, fakes.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.14.0
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.26.0

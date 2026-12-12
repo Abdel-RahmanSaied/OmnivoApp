@@ -1,0 +1,44 @@
+name: omnivo_app
+description: "Omnivo — Phase 01-A diagnostic application (engineering validation UI, not the product UI)."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.0
+
+# This package is also the pub workspace root. See docs/engineering/FOUNDATION.md.
+workspace:
+  - packages/omnivo_core
+  - packages/omnivo_discovery
+  - packages/omnivo_lg_webos
+  - packages/omnivo_device_contract
+  - packages/omnivo_samsung_tizen
+  - packages/omnivo_android_tv
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: ^1.13.0
+  intl: any # version pinned by flutter_localizations
+  flutter_secure_storage: ^11.2.0
+  omnivo_core:
+    path: packages/omnivo_core
+  omnivo_discovery:
+    path: packages/omnivo_discovery
+  omnivo_lg_webos:
+    path: packages/omnivo_lg_webos
+  omnivo_android_tv:
+    path: packages/omnivo_android_tv
+  omnivo_samsung_tizen:
+    path: packages/omnivo_samsung_tizen
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true

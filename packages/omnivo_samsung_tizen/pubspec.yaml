@@ -1,0 +1,17 @@
+name: omnivo_samsung_tizen
+description: Omnivo Samsung Tizen (WebSocket remote API) adapter — pure Dart.
+version: 0.1.0
+publish_to: none
+resolution: workspace
+environment:
+  sdk: ^3.14.0
+dependencies:
+  omnivo_core:
+    path: ../omnivo_core
+  omnivo_discovery:
+    path: ../omnivo_discovery
+dev_dependencies:
+  lints: ^6.1.0
+  test: ^1.26.0
+  omnivo_device_contract:
+    path: ../omnivo_device_contract

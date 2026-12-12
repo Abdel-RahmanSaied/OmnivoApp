@@ -1,0 +1,8 @@
+omnivo_lg_webos
+
+This package contains the LG Connect SDK test registration manifest and
+SSAP endpoint names as reproduced in aiowebostv
+(https://github.com/home-assistant-libs/aiowebostv), Copyright the
+aiowebostv authors, licensed under the Apache License, Version 2.0
+(http://www.apache.org/licenses/LICENSE-2.0). No aiowebostv source code
+was copied; protocol behaviour was re-implemented independently in Dart.

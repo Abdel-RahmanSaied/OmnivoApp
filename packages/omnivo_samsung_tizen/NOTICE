@@ -1,0 +1,37 @@
+omnivo_samsung_tizen — third-party attribution
+==============================================
+
+1. Home Assistant (https://github.com/home-assistant/core)
+   Licence: Apache License 2.0 (full text: test/fixtures/LICENSE-HomeAssistant.txt)
+   Copyright: Home Assistant contributors
+
+   Test-only material (not compiled into the app):
+   - The following fixtures are reproduced verbatim, with the same file
+     names, from tests/components/samsungtv/fixtures/. Verified byte-identical
+     to Home Assistant `dev` at commit 57d0b3d06ecb (2026-12-09); added
+     upstream in commits fca62f1ae8 (2025-05-02) and 07a04e7375 (2026-09-14):
+       test/fixtures/device_info_UE43LS003.json
+       test/fixtures/device_info_UN55KU6290.json
+       test/fixtures/device_info_UE48JU6400.json
+       test/fixtures/ws_installed_app_event.json
+   - test/discovery_probe_test.dart reuses the SSDP USN uuid, SERVER header
+     and description path from tests/components/samsungtv/fixtures/
+     ssdp_service_remote_control_receiver.json.
+   They contain only documentation-style sample data (placeholder MACs/IPs).
+   Protocol facts were also read from
+   homeassistant/components/samsungtv/{bridge.py,const.py,media_player.py,
+   manifest.json}; no code was copied.
+
+2. samsungtvws (https://github.com/xchwarze/samsung-tv-ws-api)
+   Licence: LGPL-3.0. Version consulted: 3.0.7 (the cited modules are
+   unchanged on master up to 5a2f4c5, 2026-12-01).
+   The samsungtvws source was open and consulted while this adapter was
+   written; it was not a clean-room implementation. Wire message shapes,
+   event names, endpoint paths and key names were taken from it as
+   interoperability facts. No code was copied. After the Phase 02 provenance
+   audit (docs/engineering/phase02/LICENSING-AUDIT.md), the two behaviours
+   that were sourced only from samsungtvws (a curated list of startup events
+   and an app-type launch rule) were replaced by protocol-outcome-based
+   designs. Whether the remaining use of facts is acceptable for commercial
+   distribution is a question for counsel; this notice is not a legal
+   opinion.
